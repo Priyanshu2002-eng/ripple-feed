@@ -1,16 +1,6 @@
 {
-"asOf": "2026-12-02",
+"asOf": "2026-12-03",
 "events": [
-{
-"date": "2026-12-02",
-"what": "IPO",
-"company": null,
-"symbol": null,
-"title": "Swara Baby Products IPO worth ₹800 crore to open on December 2; here's what brokerages say.",
-"source": "CNBC-TV18",
-"url": "https://www.cnbctv18.com/market/swara-baby-products-ipo-subscription-opens-december-2-gmp-latest-price-band-what-brokerages-say-20045759.htm",
-"seen": "2026-12-02"
-},
 {
 "date": "2026-12-04",
 "what": "Board meeting",
@@ -20,6 +10,16 @@
 "source": "CNBC-TV18",
 "url": "https://www.cnbctv18.com/business/idfc-first-bank-board-to-consider-fundraise-proposal-on-december-4-20045875.htm",
 "seen": "2026-12-02"
+},
+{
+"date": "2026-12-04",
+"what": "Policy",
+"company": null,
+"symbol": null,
+"title": "RBI MPC meeting: RBI Governor Sanjay Malhotra is expected to announce the monetary policy decision on Friday, December 4, at 10 am IST.&nbsp;",
+"source": "Mint",
+"url": "https://www.livemint.com/market/stock-market-news/rbi-mpc-meeting-begins-today-will-gov-sanjay-malhotra-deliver-another-25bps-rate-hike-check-date-time-and-expectation-11796209795262.html",
+"seen": "2026-12-03"
 },
 {
 "date": "2026-12-04",
