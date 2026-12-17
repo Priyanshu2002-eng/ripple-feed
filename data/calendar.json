@@ -1,45 +1,15 @@
 {
-"asOf": "2026-12-03",
+"asOf": "2026-12-17",
 "events": [
 {
-"date": "2026-12-04",
-"what": "Board meeting",
-"company": "IDFC First Bank Limited",
-"symbol": "IDFCFIRSTB",
-"title": "IDFC FIRST Bank board to consider fundraise proposal on December 4.",
-"source": "CNBC-TV18",
-"url": "https://www.cnbctv18.com/business/idfc-first-bank-board-to-consider-fundraise-proposal-on-december-4-20045875.htm",
-"seen": "2026-12-02"
-},
-{
-"date": "2026-12-04",
-"what": "Policy",
+"date": "2026-12-17",
+"what": "IPO",
 "company": null,
 "symbol": null,
-"title": "RBI MPC meeting: RBI Governor Sanjay Malhotra is expected to announce the monetary policy decision on Friday, December 4, at 10 am IST.&nbsp;",
-"source": "Mint",
-"url": "https://www.livemint.com/market/stock-market-news/rbi-mpc-meeting-begins-today-will-gov-sanjay-malhotra-deliver-another-25bps-rate-hike-check-date-time-and-expectation-11796209795262.html",
-"seen": "2026-12-03"
-},
-{
-"date": "2026-12-04",
-"what": "Policy",
-"title": "RBI monetary policy decision (MPC meets 2 to 4 December)",
-"source": "Reserve Bank of India",
-"url": "https://www.rbi.org.in/Scripts/Annualpolicy.aspx",
-"company": null,
-"symbol": null,
-"seen": null
-},
-{
-"date": "2026-12-09",
-"what": "Policy",
-"title": "US Fed rate decision (FOMC meets 8 to 9 December; dates tentative until confirmed)",
-"source": "Federal Reserve",
-"url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
-"company": null,
-"symbol": null,
-"seen": null
+"title": "Carlsberg India raises ₹1,102 cr from anchor investors; ₹3,673-cr IPO opens on Dec 17.",
+"source": "Hindu BusinessLine",
+"url": "https://www.thehindubusinessline.com/markets/carlsberg-india-raises-1102-cr-from-anchor-investors-3673-cr-ipo-opens-on-dec-17/article71824386.ece",
+"seen": "2026-12-17"
 },
 {
 "date": "2026-12-25",
