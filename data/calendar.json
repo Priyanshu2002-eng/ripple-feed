@@ -1,5 +1,5 @@
 {
-"asOf": "2026-12-20",
+"asOf": "2026-12-21",
 "events": [
 {
 "date": "2026-12-21",
@@ -12,6 +12,46 @@
 "seen": "2026-12-18"
 },
 {
+"date": "2026-12-21",
+"what": "IPO",
+"company": null,
+"symbol": null,
+"title": "The basis of allotment is expected to be finalised on December 21, with shares scheduled to list on the NSE and BSE on December 23.",
+"source": "CNBC-TV18",
+"url": "https://www.cnbctv18.com/market/svatantra-microfin-ipo-allotment-today-listing-date-steps-to-check-share-status-online-subscription-status-20057814.htm",
+"seen": "2026-12-21"
+},
+{
+"date": "2026-12-22",
+"what": "Board meeting",
+"company": null,
+"symbol": null,
+"title": "Sebi to discuss ₹1 lakh SME IPO limit, easier FPI rules and 2 other market reforms at Dec 22 board meet.",
+"source": "Mint",
+"url": "https://www.livemint.com/market/stock-market-news/sebi-to-discuss-rs-1-lakh-sme-ipo-limit-easier-fpi-rules-and-2-other-market-reforms-at-dec-22-board-meet-11797789359047.html",
+"seen": "2026-12-21"
+},
+{
+"date": "2026-12-22",
+"what": "IPO",
+"company": null,
+"symbol": null,
+"title": "Three mainboard IPOs including Sagar Defence Engineering, Krishna Buildspace and Supreet Chemicals will open for subscription from December 22 to December 24, a",
+"source": "CNBC-TV18",
+"url": "https://www.cnbctv18.com/market/upcoming-ipos-this-week-opening-listing-dates-20057672.htm",
+"seen": "2026-12-21"
+},
+{
+"date": "2026-12-23",
+"what": "IPO",
+"company": null,
+"symbol": null,
+"title": "The basis of allotment is expected to be finalised on December 21, with shares scheduled to list on the NSE and BSE on December 23.",
+"source": "CNBC-TV18",
+"url": "https://www.cnbctv18.com/market/svatantra-microfin-ipo-allotment-today-listing-date-steps-to-check-share-status-online-subscription-status-20057814.htm",
+"seen": "2026-12-21"
+},
+{
 "date": "2026-12-25",
 "what": "Market holiday",
 "title": "NSE and BSE closed for Christmas",
@@ -20,6 +60,16 @@
 "company": null,
 "symbol": null,
 "seen": null
+},
+{
+"date": "2027-01-04",
+"what": "Buyback",
+"company": "Patanjali Foods Limited",
+"symbol": "PATANJALI",
+"title": "Patanjali Foods to consider revised terms of share buyback on January 4; Stock in focus.",
+"source": "CNBC-TV18",
+"url": "https://www.cnbctv18.com/market/patanjali-foods-share-price-board-sets-revised-date-to-consider-buyback-after-hold-details-rationale-20057797.htm",
+"seen": "2026-12-21"
 }
 ]
 }
