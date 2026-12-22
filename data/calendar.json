@@ -1,26 +1,6 @@
 {
-"asOf": "2026-12-21",
+"asOf": "2026-12-22",
 "events": [
-{
-"date": "2026-12-21",
-"what": "IPO",
-"company": null,
-"symbol": null,
-"title": "Carlsberg India's ₹3,673-crore initial public offering (IPO) opened for subscription on December 17 and will close on December 21.",
-"source": "Hindu BusinessLine",
-"url": "https://www.thehindubusinessline.com/markets/carlsberg-ipo-day-1-subscription-status-live-news-updates/article71825607.ece",
-"seen": "2026-12-18"
-},
-{
-"date": "2026-12-21",
-"what": "IPO",
-"company": null,
-"symbol": null,
-"title": "The basis of allotment is expected to be finalised on December 21, with shares scheduled to list on the NSE and BSE on December 23.",
-"source": "CNBC-TV18",
-"url": "https://www.cnbctv18.com/market/svatantra-microfin-ipo-allotment-today-listing-date-steps-to-check-share-status-online-subscription-status-20057814.htm",
-"seen": "2026-12-21"
-},
 {
 "date": "2026-12-22",
 "what": "Board meeting",
@@ -40,6 +20,36 @@
 "source": "CNBC-TV18",
 "url": "https://www.cnbctv18.com/market/upcoming-ipos-this-week-opening-listing-dates-20057672.htm",
 "seen": "2026-12-21"
+},
+{
+"date": "2026-12-22",
+"what": "IPO",
+"company": null,
+"symbol": null,
+"title": "Carlsberg India's ₹3,672-crore IPO has its allotment on 22 Dec — listing date, FY26 revenue, profit and key details.",
+"source": "Mint",
+"url": "https://www.livemint.com/market/ipo/carlsberg-indias-rs-3-672-crore-ipo-has-its-allotment-on-22-dec-listing-date-fy26-revenue-profit-and-key-details-11797867809326.html",
+"seen": "2026-12-22"
+},
+{
+"date": "2026-12-22",
+"what": "IPO",
+"company": null,
+"symbol": null,
+"title": "Carlsberg India IPO allotment is expected to be finalised on December 22.",
+"source": "CNBC-TV18",
+"url": "https://www.cnbctv18.com/market/carlsberg-india-ipo-allotment-today-here-is-how-to-check-your-status-listing-date-20058524.htm",
+"seen": "2026-12-22"
+},
+{
+"date": "2026-12-22",
+"what": "Listing",
+"company": null,
+"symbol": null,
+"title": "Allotment is due on December 22, ahead of a proposed December 24 listing on the BSE and NSE.",
+"source": "Mint",
+"url": "https://www.livemint.com/market/ipo/carlsberg-indias-rs-3-672-crore-ipo-has-its-allotment-on-22-dec-listing-date-fy26-revenue-profit-and-key-details-11797867809326.html",
+"seen": "2026-12-22"
 },
 {
 "date": "2026-12-23",
