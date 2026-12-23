@@ -1,56 +1,6 @@
 {
-"asOf": "2026-12-22",
+"asOf": "2026-12-23",
 "events": [
-{
-"date": "2026-12-22",
-"what": "Board meeting",
-"company": null,
-"symbol": null,
-"title": "Sebi to discuss ₹1 lakh SME IPO limit, easier FPI rules and 2 other market reforms at Dec 22 board meet.",
-"source": "Mint",
-"url": "https://www.livemint.com/market/stock-market-news/sebi-to-discuss-rs-1-lakh-sme-ipo-limit-easier-fpi-rules-and-2-other-market-reforms-at-dec-22-board-meet-11797789359047.html",
-"seen": "2026-12-21"
-},
-{
-"date": "2026-12-22",
-"what": "IPO",
-"company": null,
-"symbol": null,
-"title": "Three mainboard IPOs including Sagar Defence Engineering, Krishna Buildspace and Supreet Chemicals will open for subscription from December 22 to December 24, a",
-"source": "CNBC-TV18",
-"url": "https://www.cnbctv18.com/market/upcoming-ipos-this-week-opening-listing-dates-20057672.htm",
-"seen": "2026-12-21"
-},
-{
-"date": "2026-12-22",
-"what": "IPO",
-"company": null,
-"symbol": null,
-"title": "Carlsberg India's ₹3,672-crore IPO has its allotment on 22 Dec — listing date, FY26 revenue, profit and key details.",
-"source": "Mint",
-"url": "https://www.livemint.com/market/ipo/carlsberg-indias-rs-3-672-crore-ipo-has-its-allotment-on-22-dec-listing-date-fy26-revenue-profit-and-key-details-11797867809326.html",
-"seen": "2026-12-22"
-},
-{
-"date": "2026-12-22",
-"what": "IPO",
-"company": null,
-"symbol": null,
-"title": "Carlsberg India IPO allotment is expected to be finalised on December 22.",
-"source": "CNBC-TV18",
-"url": "https://www.cnbctv18.com/market/carlsberg-india-ipo-allotment-today-here-is-how-to-check-your-status-listing-date-20058524.htm",
-"seen": "2026-12-22"
-},
-{
-"date": "2026-12-22",
-"what": "Listing",
-"company": null,
-"symbol": null,
-"title": "Allotment is due on December 22, ahead of a proposed December 24 listing on the BSE and NSE.",
-"source": "Mint",
-"url": "https://www.livemint.com/market/ipo/carlsberg-indias-rs-3-672-crore-ipo-has-its-allotment-on-22-dec-listing-date-fy26-revenue-profit-and-key-details-11797867809326.html",
-"seen": "2026-12-22"
-},
 {
 "date": "2026-12-23",
 "what": "IPO",
@@ -70,6 +20,16 @@
 "company": null,
 "symbol": null,
 "seen": null
+},
+{
+"date": "2026-12-29",
+"what": "Buyback",
+"company": "Vedanta Limited",
+"symbol": "VEDL",
+"title": "Vedanta Aluminium announces ₹3,400 crore share buyback at ₹425 per share; record date Dec 29.",
+"source": "CNBC-TV18",
+"url": "https://www.cnbctv18.com/market/stocks/vedanta-aluminium-announces-rs-3400-crore-share-buyback-at-rs-425-per-share-record-date-dec-29-20058984.htm",
+"seen": "2026-12-23"
 },
 {
 "date": "2027-01-04",
