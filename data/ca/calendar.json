@@ -1,0 +1,65 @@
+{
+"asOf": "2026-12-24",
+"events": [
+{
+"date": "2026-12-24",
+"what": "Market holiday",
+"title": "TSX closes early at 1:00 PM",
+"source": "TMX",
+"url": "https://www.tsx.com/en/trading/calendars-and-trading-hours/calendar",
+"company": null,
+"symbol": null,
+"seen": null
+},
+{
+"date": "2026-12-25",
+"what": "Market holiday",
+"title": "TSX closed for Christmas Day",
+"source": "TMX",
+"url": "https://www.tsx.com/en/trading/calendars-and-trading-hours/calendar",
+"company": null,
+"symbol": null,
+"seen": null
+},
+{
+"date": "2026-12-28",
+"what": "Market holiday",
+"title": "TSX closed in lieu of Boxing Day",
+"source": "TMX",
+"url": "https://www.tsx.com/en/trading/calendars-and-trading-hours/calendar",
+"company": null,
+"symbol": null,
+"seen": null
+},
+{
+"date": "2027-01-01",
+"what": "Market holiday",
+"title": "TSX closed for New Year's Day",
+"source": "TMX",
+"url": "https://www.tsx.com/en/trading/calendars-and-trading-hours/calendar",
+"company": null,
+"symbol": null,
+"seen": null
+},
+{
+"date": "2027-01-27",
+"what": "Policy",
+"title": "US Fed rate decision (FOMC meets 26 to 27 January)",
+"source": "Federal Reserve",
+"url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+"company": null,
+"symbol": null,
+"seen": null
+},
+{
+"date": "2027-02-15",
+"what": "Market holiday",
+"title": "TSX closed for Family Day",
+"source": "TMX",
+"url": "https://www.tsx.com/en/trading/calendars-and-trading-hours/calendar",
+"company": null,
+"symbol": null,
+"seen": null
+}
+]
+}

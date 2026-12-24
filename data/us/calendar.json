@@ -1,0 +1,55 @@
+{
+"asOf": "2026-12-24",
+"events": [
+{
+"date": "2026-12-24",
+"what": "Market holiday",
+"title": "NYSE closes early at 1 p.m. ET",
+"source": "NYSE",
+"url": "https://www.nyse.com/markets/hours-calendars",
+"company": null,
+"symbol": null,
+"seen": null
+},
+{
+"date": "2026-12-25",
+"what": "Market holiday",
+"title": "NYSE closed for Christmas Day",
+"source": "NYSE",
+"url": "https://www.nyse.com/markets/hours-calendars",
+"company": null,
+"symbol": null,
+"seen": null
+},
+{
+"date": "2027-01-01",
+"what": "Market holiday",
+"title": "NYSE closed for New Year's Day",
+"source": "NYSE",
+"url": "https://www.nyse.com/markets/hours-calendars",
+"company": null,
+"symbol": null,
+"seen": null
+},
+{
+"date": "2027-01-18",
+"what": "Market holiday",
+"title": "NYSE closed for Martin Luther King Jr. Day",
+"source": "NYSE",
+"url": "https://www.nyse.com/markets/hours-calendars",
+"company": null,
+"symbol": null,
+"seen": null
+},
+{
+"date": "2027-01-27",
+"what": "Policy",
+"title": "US Fed rate decision (FOMC meets 26 to 27 January)",
+"source": "Federal Reserve",
+"url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+"company": null,
+"symbol": null,
+"seen": null
+}
+]
+}

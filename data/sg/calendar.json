@@ -1,0 +1,45 @@
+{
+"asOf": "2026-12-24",
+"events": [
+{
+"date": "2026-12-25",
+"what": "Public holiday",
+"title": "Christmas Day",
+"source": "Ministry of Manpower",
+"url": "https://www.mom.gov.sg/employment-practices/public-holidays",
+"company": null,
+"symbol": null,
+"seen": null
+},
+{
+"date": "2027-01-01",
+"what": "Public holiday",
+"title": "New Year's Day",
+"source": "Ministry of Manpower",
+"url": "https://www.mom.gov.sg/employment-practices/public-holidays",
+"company": null,
+"symbol": null,
+"seen": null
+},
+{
+"date": "2027-01-27",
+"what": "Policy",
+"title": "US Fed rate decision (FOMC meets 26 to 27 January)",
+"source": "Federal Reserve",
+"url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+"company": null,
+"symbol": null,
+"seen": null
+},
+{
+"date": "2027-02-08",
+"what": "Public holiday",
+"title": "Chinese New Year holiday for people whose rest day is 7 February",
+"source": "Ministry of Manpower",
+"url": "https://www.mom.gov.sg/employment-practices/public-holidays",
+"company": null,
+"symbol": null,
+"seen": null
+}
+]
+}

@@ -1,0 +1,75 @@
+{
+"asOf": "2026-12-24",
+"events": [
+{
+"date": "2026-12-24",
+"what": "Market holiday",
+"title": "London Stock Exchange half day, closing from 12:30",
+"source": "London Stock Exchange",
+"url": "https://www.londonstockexchange.com/equities-trading/business-days",
+"company": null,
+"symbol": null,
+"seen": null
+},
+{
+"date": "2026-12-25",
+"what": "Market holiday",
+"title": "London Stock Exchange closed for Christmas Day",
+"source": "London Stock Exchange",
+"url": "https://www.londonstockexchange.com/equities-trading/business-days",
+"company": null,
+"symbol": null,
+"seen": null
+},
+{
+"date": "2026-12-28",
+"what": "Market holiday",
+"title": "London Stock Exchange closed for Boxing Day (substitute day)",
+"source": "London Stock Exchange",
+"url": "https://www.londonstockexchange.com/equities-trading/business-days",
+"company": null,
+"symbol": null,
+"seen": null
+},
+{
+"date": "2026-12-31",
+"what": "Market holiday",
+"title": "London Stock Exchange half day, closing from 12:30",
+"source": "London Stock Exchange",
+"url": "https://www.londonstockexchange.com/equities-trading/business-days",
+"company": null,
+"symbol": null,
+"seen": null
+},
+{
+"date": "2027-01-01",
+"what": "Market holiday",
+"title": "London Stock Exchange closed for New Year's Day",
+"source": "London Stock Exchange",
+"url": "https://www.londonstockexchange.com/equities-trading/business-days",
+"company": null,
+"symbol": null,
+"seen": null
+},
+{
+"date": "2027-01-27",
+"what": "Policy",
+"title": "US Fed rate decision (FOMC meets 26 to 27 January)",
+"source": "Federal Reserve",
+"url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+"company": null,
+"symbol": null,
+"seen": null
+},
+{
+"date": "2027-02-04",
+"what": "Policy",
+"title": "Bank of England rate decision and Monetary Policy Report",
+"source": "Bank of England",
+"url": "https://www.bankofengland.co.uk/monetary-policy/upcoming-mpc-dates",
+"company": null,
+"symbol": null,
+"seen": null
+}
+]
+}

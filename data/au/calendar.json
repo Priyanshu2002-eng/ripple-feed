@@ -1,0 +1,65 @@
+{
+"asOf": "2026-12-24",
+"events": [
+{
+"date": "2026-12-24",
+"what": "Market holiday",
+"title": "ASX closes early",
+"source": "ASX",
+"url": "https://www.asx.com.au/markets/market-resources/trading-hours-calendar/cash-market-trading-hours/trading-calendar",
+"company": null,
+"symbol": null,
+"seen": null
+},
+{
+"date": "2026-12-25",
+"what": "Market holiday",
+"title": "ASX closed for Christmas Day",
+"source": "ASX",
+"url": "https://www.asx.com.au/markets/market-resources/trading-hours-calendar/cash-market-trading-hours/trading-calendar",
+"company": null,
+"symbol": null,
+"seen": null
+},
+{
+"date": "2026-12-28",
+"what": "Market holiday",
+"title": "ASX closed for Boxing Day",
+"source": "ASX",
+"url": "https://www.asx.com.au/markets/market-resources/trading-hours-calendar/cash-market-trading-hours/trading-calendar",
+"company": null,
+"symbol": null,
+"seen": null
+},
+{
+"date": "2027-01-01",
+"what": "Market holiday",
+"title": "ASX closed for New Year's Day",
+"source": "ASX",
+"url": "https://www.asx.com.au/markets/market-resources/trading-hours-calendar/cash-market-trading-hours/trading-calendar",
+"company": null,
+"symbol": null,
+"seen": null
+},
+{
+"date": "2027-01-26",
+"what": "Market holiday",
+"title": "ASX closed for Australia Day",
+"source": "ASX",
+"url": "https://www.asx.com.au/markets/market-resources/trading-hours-calendar/cash-market-trading-hours/trading-calendar",
+"company": null,
+"symbol": null,
+"seen": null
+},
+{
+"date": "2027-01-27",
+"what": "Policy",
+"title": "US Fed rate decision (FOMC meets 26 to 27 January)",
+"source": "Federal Reserve",
+"url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+"company": null,
+"symbol": null,
+"seen": null
+}
+]
+}
