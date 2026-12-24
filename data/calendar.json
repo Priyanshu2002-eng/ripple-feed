@@ -1,16 +1,6 @@
 {
-"asOf": "2026-12-23",
+"asOf": "2026-12-24",
 "events": [
-{
-"date": "2026-12-23",
-"what": "IPO",
-"company": null,
-"symbol": null,
-"title": "The basis of allotment is expected to be finalised on December 21, with shares scheduled to list on the NSE and BSE on December 23.",
-"source": "CNBC-TV18",
-"url": "https://www.cnbctv18.com/market/svatantra-microfin-ipo-allotment-today-listing-date-steps-to-check-share-status-online-subscription-status-20057814.htm",
-"seen": "2026-12-21"
-},
 {
 "date": "2026-12-25",
 "what": "Market holiday",
@@ -40,6 +30,36 @@
 "source": "CNBC-TV18",
 "url": "https://www.cnbctv18.com/market/patanjali-foods-share-price-board-sets-revised-date-to-consider-buyback-after-hold-details-rationale-20057797.htm",
 "seen": "2026-12-21"
+},
+{
+"date": "2027-01-12",
+"what": "Board meeting",
+"company": "Tata Consultancy Services Limited",
+"symbol": "TCS",
+"title": "TCS to announce Q3 results on January 12, 2027; board to consider third interim dividend.",
+"source": "CNBC-TV18",
+"url": "https://www.cnbctv18.com/market/stocks/tcs-to-announce-q3-results-on-january-12-2027-board-to-consider-third-interim-dividend-20059705.htm",
+"seen": "2026-12-24"
+},
+{
+"date": "2027-01-12",
+"what": "Results",
+"company": "Tata Consultancy Services Limited",
+"symbol": "TCS",
+"title": "TCS will meet on January 12, 2027, to review its Q3FY27 results and consider a third interim dividend.",
+"source": "Mint",
+"url": "https://www.livemint.com/market/stock-market-news/tcs-q3-results-dividend-announcement-date-and-time-quarterly-earnings-schedule-declared-in-exchange-filing-details-11798031166007.html",
+"seen": "2026-12-24"
+},
+{
+"date": "2027-01-16",
+"what": "Results",
+"company": "ICICI Bank Limited",
+"symbol": "ICICIBANK",
+"title": "ICICI Bank Q3 Results Date: ICICI Bank will announce its Q3 results on January 16, 2027, as the private lender’s shares have rallied nearly 22% so far this year",
+"source": "Mint",
+"url": "https://www.livemint.com/market/stock-market-news/icici-bank-q3-results-date-board-meeting-dividend-earnings-call-share-price-history-11798018910610.html",
+"seen": "2026-12-24"
 }
 ]
 }
