@@ -1,5 +1,5 @@
 {
-"asOf": "2026-12-24",
+"asOf": "2026-12-25",
 "events": [
 {
 "date": "2026-12-25",
@@ -20,6 +20,16 @@
 "source": "CNBC-TV18",
 "url": "https://www.cnbctv18.com/market/stocks/vedanta-aluminium-announces-rs-3400-crore-share-buyback-at-rs-425-per-share-record-date-dec-29-20058984.htm",
 "seen": "2026-12-23"
+},
+{
+"date": "2026-12-31",
+"what": "Dividend",
+"company": "Rail Vikas Nigam Limited",
+"symbol": "RVNL",
+"title": "RVNL dividend 2026 record date is on December 31, while the dividend payout will be done within 30 days of dividend declaration.&nbsp;",
+"source": "Mint",
+"url": "https://www.livemint.com/market/stock-market-news/rvnl-dividend-railway-company-announces-rs-1-payout-per-share-check-record-date-and-payment-date-11798107864781.html",
+"seen": "2026-12-25"
 },
 {
 "date": "2027-01-04",
