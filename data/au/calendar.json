@@ -1,16 +1,6 @@
 {
-"asOf": "2026-12-24",
+"asOf": "2026-12-25",
 "events": [
-{
-"date": "2026-12-24",
-"what": "Market holiday",
-"title": "ASX closes early",
-"source": "ASX",
-"url": "https://www.asx.com.au/markets/market-resources/trading-hours-calendar/cash-market-trading-hours/trading-calendar",
-"company": null,
-"symbol": null,
-"seen": null
-},
 {
 "date": "2026-12-25",
 "what": "Market holiday",

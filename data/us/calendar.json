@@ -1,16 +1,6 @@
 {
-"asOf": "2026-12-24",
+"asOf": "2026-12-25",
 "events": [
-{
-"date": "2026-12-24",
-"what": "Market holiday",
-"title": "NYSE closes early at 1 p.m. ET",
-"source": "NYSE",
-"url": "https://www.nyse.com/markets/hours-calendars",
-"company": null,
-"symbol": null,
-"seen": null
-},
 {
 "date": "2026-12-25",
 "what": "Market holiday",

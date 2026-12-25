@@ -1,16 +1,6 @@
 {
-"asOf": "2026-12-24",
+"asOf": "2026-12-25",
 "events": [
-{
-"date": "2026-12-24",
-"what": "Market holiday",
-"title": "TSX closes early at 1:00 PM",
-"source": "TMX",
-"url": "https://www.tsx.com/en/trading/calendars-and-trading-hours/calendar",
-"company": null,
-"symbol": null,
-"seen": null
-},
 {
 "date": "2026-12-25",
 "what": "Market holiday",
