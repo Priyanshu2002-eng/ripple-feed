@@ -1,16 +1,6 @@
 {
-"asOf": "2026-12-25",
+"asOf": "2026-12-26",
 "events": [
-{
-"date": "2026-12-25",
-"what": "Public holiday",
-"title": "Christmas Day",
-"source": "Ministry of Manpower",
-"url": "https://www.mom.gov.sg/employment-practices/public-holidays",
-"company": null,
-"symbol": null,
-"seen": null
-},
 {
 "date": "2027-01-01",
 "what": "Public holiday",

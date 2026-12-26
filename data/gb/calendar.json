@@ -1,16 +1,6 @@
 {
-"asOf": "2026-12-25",
+"asOf": "2026-12-26",
 "events": [
-{
-"date": "2026-12-25",
-"what": "Market holiday",
-"title": "London Stock Exchange closed for Christmas Day",
-"source": "London Stock Exchange",
-"url": "https://www.londonstockexchange.com/equities-trading/business-days",
-"company": null,
-"symbol": null,
-"seen": null
-},
 {
 "date": "2026-12-28",
 "what": "Market holiday",

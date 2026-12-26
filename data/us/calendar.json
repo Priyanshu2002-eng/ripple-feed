@@ -1,16 +1,6 @@
 {
-"asOf": "2026-12-25",
+"asOf": "2026-12-26",
 "events": [
-{
-"date": "2026-12-25",
-"what": "Market holiday",
-"title": "NYSE closed for Christmas Day",
-"source": "NYSE",
-"url": "https://www.nyse.com/markets/hours-calendars",
-"company": null,
-"symbol": null,
-"seen": null
-},
 {
 "date": "2027-01-01",
 "what": "Market holiday",
