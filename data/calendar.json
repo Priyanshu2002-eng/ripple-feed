@@ -1,15 +1,15 @@
 {
-"asOf": "2026-12-25",
+"asOf": "2026-12-26",
 "events": [
 {
-"date": "2026-12-25",
-"what": "Market holiday",
-"title": "NSE and BSE closed for Christmas",
-"source": "NSE circular 54/2025 (trading holidays 2026)",
-"url": "https://nsearchives.nseindia.com/content/circulars/FAOP71777.pdf",
-"company": null,
-"symbol": null,
-"seen": null
+"date": "2026-12-28",
+"what": "Board meeting",
+"company": "Indian Oil Corporation Limited",
+"symbol": "IOC",
+"title": "IRCTC’s board will consider a FY27 dividend on December 28, and its record date is January 1.",
+"source": "Mint",
+"url": "https://www.livemint.com/market/stock-market-news/upcoming-psu-dividend-record-dates-next-week-dec-28-jan-1-indian-oil-ircon-rvnl-and-irctc-amount-stock-returns-11798213348877.html",
+"seen": "2026-12-26"
 },
 {
 "date": "2026-12-29",
@@ -20,6 +20,16 @@
 "source": "CNBC-TV18",
 "url": "https://www.cnbctv18.com/market/stocks/vedanta-aluminium-announces-rs-3400-crore-share-buyback-at-rs-425-per-share-record-date-dec-29-20058984.htm",
 "seen": "2026-12-23"
+},
+{
+"date": "2026-12-30",
+"what": "Dividend",
+"company": "Indian Oil Corporation Limited",
+"symbol": "IOC",
+"title": "Indian Oil, IRCON International and RVNL have announced interim dividends, with record dates on December 30 or 31.",
+"source": "Mint",
+"url": "https://www.livemint.com/market/stock-market-news/upcoming-psu-dividend-record-dates-next-week-dec-28-jan-1-indian-oil-ircon-rvnl-and-irctc-amount-stock-returns-11798213348877.html",
+"seen": "2026-12-26"
 },
 {
 "date": "2026-12-31",
