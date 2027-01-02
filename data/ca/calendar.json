@@ -1,16 +1,6 @@
 {
-"asOf": "2026-12-31",
+"asOf": "2027-01-02",
 "events": [
-{
-"date": "2027-01-01",
-"what": "Market holiday",
-"title": "TSX closed for New Year's Day",
-"source": "TMX",
-"url": "https://www.tsx.com/en/trading/calendars-and-trading-hours/calendar",
-"company": null,
-"symbol": null,
-"seen": null
-},
 {
 "date": "2027-01-27",
 "what": "Policy",
